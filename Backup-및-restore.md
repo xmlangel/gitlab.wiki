@@ -15,3 +15,4 @@ gitlab-rake gitlab:backup:restore BACKUP=1504876331_2017_09_08_9.5.4
 
 https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/raketasks/backup_restore.md
  
+brew install -v gpg

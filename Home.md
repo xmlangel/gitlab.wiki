@@ -1,1 +1,3 @@
 Welcome to the gitlab wiki!
+
+https://hub.docker.com/r/gitlab/gitlab-ce/~/dockerfile/
